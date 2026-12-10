@@ -1,0 +1,8 @@
+{
+  "name": "GHIRAS – غِراس",
+  "description": "Bilingual Child Nutrition & Healthy Growth Platform for parents, caregivers, nurses, and healthcare educators (birth to 6 years).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
